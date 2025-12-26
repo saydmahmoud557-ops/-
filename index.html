@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="ar">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>مفاجأة 😎</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background: linear-gradient(135deg, #2196f3, #9c27b0);
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      height: 100vh;
+
+      color: white;
+
+      text-align: center;
+
+    }
+
+    .box {
+
+      background: rgba(0,0,0,0.3);
+
+      padding: 30px;
+
+      border-radius: 15px;
+
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+    }
+
+    button {
+
+      margin-top: 20px;
+
+      padding: 12px 25px;
+
+      font-size: 18px;
+
+      border: none;
+
+      border-radius: 25px;
+
+      cursor: pointer;
+
+      background: #ffeb3b;
+
+      color: #000;
+
+    }
+
+    button:hover {
+
+      background: #ffc107;
+
+    }
+
+    .hidden {
+
+      display: none;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="box">
+
+    <h1 id="title">اضغط هنا بسرعة 👀</h1>
+
+    <p id="text">في حاجة مهمة مستنياك 😏</p>
+
+    <button onclick="prank()">اضغط</button>
+
+  </div>
+
+  <script>
+
+    function prank() {
+
+      document.body.style.background = "#000";
+
+      document.getElementById("title").innerText = "😂😂😂";
+
+      document.getElementById("text").innerText =
+
+        "ولا حاجة… بس حبيت أضحكك 😜\nيومك فل ❤️";
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+<script>
+
+  function prank() {
+
+    document.body.style.background = "#000";
+
+    document.getElementById("title").innerText = "😂😂😂";
+
+    document.getElementById("text").innerText =
+
+      "ولا حاجة… بس حبيت أضحكك 😜\nيومك فل ❤️ - من محمود";
+
+  }
+
+</script>
